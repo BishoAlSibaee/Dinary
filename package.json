@@ -1,0 +1,16 @@
+{
+  "name": "dinari",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Dinari - online Arabic card games platform (monorepo root)",
+  "workspaces": [
+    "shared",
+    "backend"
+  ],
+  "scripts": {
+    "build": "npm run build -w @dinari/shared && npm run build -w @dinari/backend",
+    "dev": "npm run build -w @dinari/shared && npm run dev -w @dinari/backend",
+    "test": "npm run build -w @dinari/shared && npm test -w @dinari/backend",
+    "sync:dialects": "node scripts/sync-dialects.mjs"
+  }
+}

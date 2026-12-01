@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Matches AppColors.background in lib/theme/app_theme.dart - keeps the
+         native pre-Flutter launch background from flashing white/default
+         before the Dart SplashScreen (same navy) takes over. -->
+    <color name="dinari_navy">#0B1730</color>
+</resources>

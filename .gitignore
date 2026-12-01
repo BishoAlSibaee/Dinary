@@ -1,0 +1,21 @@
+node_modules/
+dist/
+*.log
+.env
+.DS_Store
+
+# Firebase credentials (Phase 2 - phone auth / push notifications)
+backend/firebase-service-account.json
+frontend/android/app/google-services.json
+frontend/ios/Runner/GoogleService-Info.plist
+
+# Local SQLite user-profile store (backend/src/db.ts)
+backend/dinari.db
+backend/dinari.db-*
+
+# Root-level Firebase client config
+/google-services.json
+
+# Local tool state
+.dart_tool/
+.claude/
